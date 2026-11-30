@@ -13,6 +13,8 @@ data:
           name: ALTIBASE/altibase
         - id: 25780780
           name: AlaSQL/alasql
+        - id: 159717931
+          name: Altinity/ClickHouse
         - id: 621929252
           name: ArroyoSystems/arroyo
         - id: 22427082
@@ -85,6 +87,8 @@ data:
           name: RayforceDB/rayforce
         - id: 74375185
           name: RedBeardLab/rediSQL
+        - id: 1304571083
+          name: RelativeDB/RelQL
         - id: 30113463
           name: Remi-Coulom/joedb
         - id: 574694308
@@ -281,6 +285,8 @@ data:
           name: hydradatabase/columnar
         - id: 1101734601
           name: hyparam/squirreling
+        - id: 1219953365
+          name: hyperbyte-cloud/hyperbytedb
         - id: 87414843
           name: hyrise/hyrise
         - id: 13589020
@@ -329,6 +335,8 @@ data:
           name: mattbostock/timbala
         - id: 780362035
           name: maxnilz/sboxdb
+        - id: 226077652
+          name: michalwidera/retractordb
         - id: 463071559
           name: minovakovi/akdb
         - id: 62660036

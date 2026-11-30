@@ -279,6 +279,8 @@ data:
           name: mitchellh/lightcloud
         - id: 1372117
           name: nathanmarz/elephantdb
+        - id: 1289065305
+          name: nexirdb/nexir-mvcc-core
         - id: 149145424
           name: nextgres/oss-haildb
         - id: 858384155
@@ -317,6 +319,8 @@ data:
           name: prestodb/presto
         - id: 6838921
           name: prometheus/prometheus
+        - id: 1001530708
+          name: raptodb/rapto
         - id: 542714
           name: ravendb/ravendb
         - id: 10081109

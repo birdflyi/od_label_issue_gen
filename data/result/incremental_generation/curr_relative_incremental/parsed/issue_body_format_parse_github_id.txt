@@ -1,20 +1,10 @@
-Label: Columnar
-
-Type: Tech-1
-
-Repos:
-
-- 60246359 # repo:ClickHouse/ClickHouse
-
 Label: Graph
 
 Type: Tech-1
 
 Repos:
 
-- 1287908540 # repo:hydra-db/hydradb
-- 1278216455 # repo:katsut/stromadb
-- 903680048 # repo:rush-db/rushdb
+- 1304571083 # repo:RelativeDB/RelQL
 
 Label: Key-value
 
@@ -22,9 +12,8 @@ Type: Tech-1
 
 Repos:
 
-- 432666326 # repo:camusdb/camusdb
-- 411333835 # repo:prakis/keyval
-- 903680048 # repo:rush-db/rushdb
+- 1289065305 # repo:nexirdb/nexir-mvcc-core
+- 1001530708 # repo:raptodb/rapto
 
 Label: Relational
 
@@ -32,17 +21,8 @@ Type: Tech-1
 
 Repos:
 
-- 432666326 # repo:camusdb/camusdb
-- 1290297103 # repo:kocoygroup-id/AsaDB
-- 370529505 # repo:polardb/PolarDB-for-PostgreSQL
-
-Label: Vector
-
-Type: Tech-1
-
-Repos:
-
-- 1278216455 # repo:katsut/stromadb
-- 1361742183 # repo:mchl-labs/chronovec
-- 903680048 # repo:rush-db/rushdb
+- 159717931 # repo:Altinity/ClickHouse
+- 1304571083 # repo:RelativeDB/RelQL
+- 1219953365 # repo:hyperbyte-cloud/hyperbytedb
+- 226077652 # repo:michalwidera/retractordb
 

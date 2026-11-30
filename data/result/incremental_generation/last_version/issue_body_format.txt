@@ -24,6 +24,7 @@ Type: Tech-1
 
 Repos:
 
+- ClickHouse/ClickHouse
 - gridgain/gridgain
 
 Label: Content
@@ -257,9 +258,11 @@ Repos:
 - fluree/db
 - gchq/Gaffer
 - gurneyalex/cubicweb
+- hydra-db/hydradb
 - hypergraphdb/hypergraphdb
 - jssmith/stigdb
 - katehonz/barabaDB
+- katsut/stromadb
 - krotik/eliasdb
 - kuzudb/kuzu
 - lambdazen/bitsy
@@ -276,6 +279,7 @@ Repos:
 - quoll/asami
 - ragedb/ragedb
 - rayokota/hgraphdb
+- rush-db/rushdb
 - sanonone/kektordb
 - skaiworldwide-oss/agensgraph
 - sochdb/sochdb
@@ -367,6 +371,7 @@ Repos:
 - boltdb/bolt
 - bytedance/terarkdb
 - cachelot/cachelot
+- camusdb/camusdb
 - cbd/edis
 - cberner/redb
 - chromodb/chromodb
@@ -460,6 +465,7 @@ Repos:
 - pilgr/Paper
 - pingcap/tidb
 - pmwkaa/sophia
+- prakis/keyval
 - prestodb/presto
 - prometheus/prometheus
 - ravendb/ravendb
@@ -476,6 +482,7 @@ Repos:
 - robmerrell/hipsterdb
 - roma/roma
 - rosedblabs/rosedb
+- rush-db/rushdb
 - sabledb-io/sabledb
 - sachin-sinha/BangDB
 - saurabh0719/elara
@@ -721,6 +728,7 @@ Repos:
 - beardedeagle/mnesiac
 - biokoda/actordb
 - bloomberg/comdb2
+- camusdb/camusdb
 - canonical/dqlite
 - carlosbarbosamexico/narayana
 - cashapp/pranadb
@@ -784,6 +792,7 @@ Repos:
 - kashyap-devansh/Ark
 - kelindar/column
 - kkuchta/tabdb
+- kocoygroup-id/AsaDB
 - lasect/discodb
 - launix-de/memcp
 - lealone/Lealone
@@ -822,6 +831,7 @@ Repos:
 - pipelinedb/pipelinedb
 - plabayo/venndb
 - pocketbase/pocketbase
+- polardb/PolarDB-for-PostgreSQL
 - polypheny/Polypheny-DB
 - postgres/postgres
 - ppml38/icecoal
@@ -974,8 +984,10 @@ Repos:
 - jina-ai/vectordb
 - jose-compu/logosdb
 - kagisearch/vectordb
+- katsut/stromadb
 - marekgalovic/anndb
 - marqo-ai/marqo
+- mchl-labs/chronovec
 - milvus-io/milvus
 - nambok/mentedb
 - nubskr/satoriDB
@@ -983,6 +995,7 @@ Repos:
 - oceanbase/seekdb
 - philippgille/chromem-go
 - qdrant/qdrant
+- rush-db/rushdb
 - sochdb/sochdb
 - vdaas/vald
 - vearch/vearch

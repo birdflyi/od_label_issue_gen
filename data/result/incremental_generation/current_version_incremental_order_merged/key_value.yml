@@ -139,6 +139,7 @@ data:
     - 681372871 # repo:microsoft/garnet
     - 143239 # repo:mitchellh/lightcloud
     - 1372117 # repo:nathanmarz/elephantdb
+    - 1289065305 # repo:nexirdb/nexir-mvcc-core
     - 149145424 # repo:nextgres/oss-haildb
     - 858384155 # repo:nubskr/nubmq
     - 160784930 # repo:nutsdb/nutsdb
@@ -158,6 +159,7 @@ data:
     - 411333835 # repo:prakis/keyval
     - 5349565 # repo:prestodb/presto
     - 6838921 # repo:prometheus/prometheus
+    - 1001530708 # repo:raptodb/rapto
     - 542714 # repo:ravendb/ravendb
     - 10081109 # repo:rax-maas/blueflood
     - 156018 # repo:redis/redis

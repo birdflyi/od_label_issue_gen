@@ -2,6 +2,7 @@ name: Database - Relational
 type: Tech-1
 data:
   github_repo:
-    - 432666326 # repo:camusdb/camusdb
-    - 1290297103 # repo:kocoygroup-id/AsaDB
-    - 370529505 # repo:polardb/PolarDB-for-PostgreSQL
+    - 159717931 # repo:Altinity/ClickHouse
+    - 1304571083 # repo:RelativeDB/RelQL
+    - 1219953365 # repo:hyperbyte-cloud/hyperbytedb
+    - 226077652 # repo:michalwidera/retractordb
